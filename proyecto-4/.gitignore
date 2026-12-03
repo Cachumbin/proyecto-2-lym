@@ -1,0 +1,9 @@
+target/
+salida/
+kotlin-app/build/
+kotlin-app/.gradle/
+bin/
+.DS_Store
+*.class
+.idea/
+rascal-shell-stable.jar
